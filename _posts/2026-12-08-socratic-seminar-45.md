@@ -34,6 +34,7 @@ This meetup will be run in the format of a Socratic Seminar, inspired by other [
  - [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
  - [Default SSH Keys](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
  - [Elliptic Curve Cryptography Basics](https://medium.com/@elusivprivacy/an-introduction-to-elliptic-curve-cryptography-19a6e5752fcf)
+ - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)
 
 # Bitcoin
  - [Joint statement on post-quantum signature prioritization](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
